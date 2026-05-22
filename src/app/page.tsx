@@ -84,7 +84,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/futuristic-representation-water-structure_23-2151048139.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/futuristic-representation-water-structure_23-2151048139.jpg?_wi=1"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -153,7 +153,7 @@ export default function LandingPage() {
           title: "Expert Team",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/people-repairing-computer-chips_23-2150880955.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/people-repairing-computer-chips_23-2150880955.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -174,7 +174,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-vector/gear-house-logo-creative_474888-2702.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-structure_23-2151048139.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-structure_23-2151048139.jpg?_wi=2",
           imageAlt: "tech service abstract icon",
         },
         {
@@ -186,7 +186,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-vector/flat-design-electronics-logo-templates_23-2148985012.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/people-repairing-computer-chips_23-2150880955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-repairing-computer-chips_23-2150880955.jpg?_wi=2",
           imageAlt: "tech service abstract icon",
         },
         {
@@ -198,7 +198,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/paper-craft-art-cog-icon_53876-88566.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/view-retro-computer-hardware_23-2149506834.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-retro-computer-hardware_23-2149506834.jpg?_wi=1",
           imageAlt: "tech service abstract icon",
         },
       ]}
@@ -220,7 +220,7 @@ export default function LandingPage() {
           name: "Mechanical Keyboard",
           price: "₹4,999",
           variant: "Wireless",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-retro-computer-hardware_23-2149506834.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-retro-computer-hardware_23-2149506834.jpg?_wi=2",
         },
         {
           id: "2",
